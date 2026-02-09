@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dune Beats - Desert Party</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="header__container" aria-label="Основная навигация">
+            <a href="#hero" class="logo" aria-label="Dune Beats - На главную">
+                <img src="images/pyramid-logo.svg" alt="" class="logo__icon" aria-hidden="true">
+                <span class="logo__text">DUNE BEATS</span>
+            </a>
+            <ul class="nav__list" role="menubar">
+                <li role="none"><a href="#hero" role="menuitem">Event</a></li>
+                <li role="none"><a href="#pricing" role="menuitem">Tickets</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Kontacts</a></li>
+            </ul>
+            <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <ul class="mobile-menu" id="mobile-menu" role="menu" aria-hidden="true">
+            <li role="none"><a href="#hero" role="menuitem">Event</a></li>
+            <li role="none"><a href="#pricing" role="menuitem">Tickets</a></li>
+            <li role="none"><a href="#contact" role="menuitem">Kontacts</a></li>
+        </ul>
+    </header>
+
+    <main role="main">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <figure class="hero__bg" aria-hidden="true">
+                <img src="images/hero-bg.svg" alt="" class="hero__bg-img">
+            </figure>
+            <article class="hero__content">
+                <div class="container hero__inner">
+                    <h1 class="hero__title" id="hero-title">DUNE BEATS</h1>
+                    <p class="hero__subtitle">event starts in</p>
+                    
+                    <time class="countdown" aria-label="Обратный отсчёт до события">
+                        <span class="countdown__item">
+                            <span class="countdown__number" id="days" aria-label="дней">55</span>
+                            <span class="countdown__label">days</span>
+                        </span>
+                        <span class="countdown__item">
+                            <span class="countdown__number" id="hours" aria-label="часов">22</span>
+                            <span class="countdown__label">hours</span>
+                        </span>
+                        <span class="countdown__item">
+                            <span class="countdown__number" id="minutes" aria-label="минут">18</span>
+                            <span class="countdown__label">minutes</span>
+                        </span>
+                        <span class="countdown__item">
+                            <span class="countdown__number" id="seconds" aria-label="секунд">00</span>
+                            <span class="countdown__label">seconds</span>
+                        </span>
+                    </time>
+
+                    <a href="#pricing" class="btn btn--primary">Get tickets</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Event Info Section -->
+        <section class="event-info" id="info" aria-labelledby="info-title">
+            <div class="container">
+                <h2 class="section-title" id="info-title">Event Information</h2>
+                <div class="info-grid info-grid--3">
+                    <div class="info-card info-card--bg1">
+                        <div class="info-card__icon-wrap">
+                            <span class="info-card__icon" aria-hidden="true">🎧</span>
+                        </div>
+                        <h3 class="info-card__title">Lineup Highlights</h3>
+                        <p class="info-card__text">Discover world-class DJs and producers headlining DUNE BEATS with exclusive techno, house, and experimental sets.</p>
+                    </div>
+                    <div class="info-card info-card--bg2">
+                        <div class="info-card__icon-wrap">
+                            <span class="info-card__icon" aria-hidden="true">🏜️</span>
+                        </div>
+                        <h3 class="info-card__title">Venue Vibes</h3>
+                        <p class="info-card__text">Experience open-air magic under starlit desert skies, featuring immersive stages with LED dunes and pyrotechnics.</p>
+                    </div>
+                    <div class="info-card info-card--bg3">
+                        <div class="info-card__icon-wrap">
+                            <span class="info-card__icon" aria-hidden="true">🎪</span>
+                        </div>
+                        <h3 class="info-card__title">Festival Essentials</h3>
+                        <p class="info-card__text">Join a global community of music lovers for creativity, connection, and epic nights of dancing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <h2 class="section-title" id="pricing-title">Choose Your Ticket</h2>
+                <ul class="pricing__grid" role="list">
+                    <!-- Standard -->
+                    <li>
+                        <article class="ticket-card">
+                            <span class="ticket-card__badge ticket-card__badge--hot">🔥 Early Bird</span>
+                            <h3 class="ticket-card__name">Standard</h3>
+                            <p class="ticket-card__desc">1 Day Pass</p>
+                            <p class="ticket-card__price">$79 <span class="ticket-card__price-old">$99</span></p>
+                            <p class="ticket-card__stock">⏳ 24 tickets left</p>
+                            <ul class="ticket-card__features">
+                                <li>✅ Basic festival entry</li>
+                                <li>✅ Access to main stage</li>
+                                <li>✅ Food court access</li>
+                            </ul>
+                            <a href="#" class="btn btn--buy">BUY NOW <span aria-hidden="true">↗</span></a>
+                        </article>
+                    </li>
+                    <!-- Full Pass -->
+                    <li>
+                        <article class="ticket-card ticket-card--popular">
+                            <span class="ticket-card__badge ticket-card__badge--popular">👥 Most Popular</span>
+                            <h3 class="ticket-card__name">Full Pass</h3>
+                            <p class="ticket-card__desc">3 Day Pass</p>
+                            <p class="ticket-card__price">$199 <span class="ticket-card__price-old">$279</span></p>
+                            <p class="ticket-card__stock">⏳ 156 tickets left</p>
+                            <ul class="ticket-card__features">
+                                <li>✅ All 3 days access</li>
+                                <li>✅ All stages access</li>
+                                <li>✅ Food court access</li>
+                                <li>✅ Festival wristband</li>
+                                <li>✅ Event program</li>
+                            </ul>
+                            <a href="#" class="btn btn--buy">BUY NOW <span aria-hidden="true">↗</span></a>
+                        </article>
+                    </li>
+                    <!-- VIP -->
+                    <li>
+                        <article class="ticket-card ticket-card--vip">
+                            <span class="ticket-card__badge ticket-card__badge--vip">👑 VIP Experience</span>
+                            <h3 class="ticket-card__name">VIP</h3>
+                            <p class="ticket-card__desc">3 Day Premium</p>
+                            <p class="ticket-card__price">$449 <span class="ticket-card__price-old">$599</span></p>
+                            <p class="ticket-card__stock">⏳ 12 tickets left</p>
+                            <ul class="ticket-card__features">
+                                <li>👑 VIP entrance lane</li>
+                                <li>👑 Front stage area</li>
+                                <li>👑 Private VIP bar</li>
+                                <li>👑 Premium restrooms</li>
+                                <li>👑 Exclusive merch pack</li>
+                                <li>👑 Meet & greet access</li>
+                            </ul>
+                            <a href="#" class="btn btn--buy btn--vip">GET VIP <span aria-hidden="true">↗</span></a>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <figure class="about__bg" aria-hidden="true">
+                <img src="images/grok-image-cc270905-b5df-427c-b693-9a7b64f3c7b2 1.png" alt="" class="about__bg-img">
+            </figure>
+            <article class="about__overlay">
+                <div class="container about__content">
+                    <h2 class="section-title" id="about-title">About This Event</h2>
+                    <p class="about__text">DUNE BEATS is an electrifying musical festival pulsating with desert-inspired electronic beats. Held under starlit skies, it transforms open landscapes into a rhythmic oasis blending techno, house, and experimental sounds. Top-tier DJs and producers deliver high-energy live sets on stunning stages with LED projections and pyrotechnics evoking vast dunes. Attendees immerse in interactive art zones, gourmet food trucks, and chill-out areas for ultimate festival vibes. From sunset to sunrise, the event fosters creativity, community, and non-stop dancing. DUNE BEATS celebrates freedom, energy, and the magic of shared beats.</p>
+                    <button class="btn btn--text" aria-expanded="false">
+                        Read more <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta" id="contact" aria-labelledby="cta-title">
+            <div class="cta__particles" aria-hidden="true"></div>
+            <article class="container cta__content">
+                <h2 class="section-title" id="cta-title">Ready to Join?</h2>
+                <p class="cta__text">Get your tickets now and experience the ultimate desert party</p>
+                
+                <div class="cta__avatars">
+                    <span class="cta__count">+2.8k attending</span>
+                </div>
+                
+                <a href="#pricing" class="btn btn--primary btn--pulse">Get tickets</a>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo" id="footer">
+        <section class="container">
+            <nav class="footer__top" aria-label="Подвал">
+                <a href="#hero" class="logo footer__logo" aria-label="На главную">
+                    <img src="images/pyramid-logo.svg" alt="" class="logo__icon" aria-hidden="true">
+                    <span class="logo__text">DUNE BEATS</span>
+                </a>
+                <address class="footer__social">
+                    <span>FOLLOW US</span>
+                    <ul class="social-links" role="list">
+                        <li><a href="#" class="social-link" aria-label="Facebook">f</a></li>
+                        <li><a href="#" class="social-link" aria-label="Instagram">📷</a></li>
+                        <li><a href="#" class="social-link" aria-label="YouTube">▶</a></li>
+                    </ul>
+                </address>
+            </nav>
+            <p class="footer__bottom">
+                © 2026 DUNE BEATS - 
+                <a href="#">COOKIES</a> - 
+                <a href="#">PRIVACY</a> - 
+                <a href="#">LEGAL NOTICES</a>
+            </p>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
